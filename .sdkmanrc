@@ -1,0 +1,4 @@
+# SDKMAN! — versões do projeto (ativa com sdkman_auto_env=true)
+# Ao entrar na pasta, o terminal sugere instalar/trocar para estas versões.
+java=25.0.5.1+2-tem
+gradle=9.4.1
